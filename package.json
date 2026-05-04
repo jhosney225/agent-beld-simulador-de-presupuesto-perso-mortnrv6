@@ -1,0 +1,6 @@
+{
+  "name": "agent-beld-simulador-de-presupuesto-perso-mortnrv6",
+  "version": "1.0.0",
+  "description": "Proyecto de Beld [Gen23]: simulador de presupuesto personal mensual",
+  "main": "index.js"
+}
